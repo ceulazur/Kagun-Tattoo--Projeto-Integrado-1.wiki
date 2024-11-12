@@ -1,2 +1,2 @@
 * [Apresentação 1: Para onde vamos?](https://www.canva.com/design/DAGWGge7UOo/I4a9Hy-W5PJuSdYEGcrleg/edit?utm_content=DAGWGge7UOo&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
-* [Requisitos v1](https://docs.google.com/document/d/1hV4jDfQoh--8KflPEAYR8vkrNEFGNMS4g-OoGKV_hE0/edit?usp=sharing)
+* [Requisitos v1](https://drive.google.com/file/d/1SAhd1VgBnvJJadQaSuAI4gN61pnqLDrJ/view?usp=sharing)
